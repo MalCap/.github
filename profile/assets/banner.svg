@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="MalCap">
+  <defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0 L0 0 L0 64" fill="none" stroke="#133150" stroke-width="1" opacity="0.35"/></pattern></defs>
+  <rect width="1280" height="320" fill="#0B1F33"/><rect width="1280" height="320" fill="url(#grid)"/>
+  <line x1="0" y1="48" x2="1280" y2="48" stroke="#133150"/><line x1="0" y1="264" x2="1280" y2="264" stroke="#133150"/>
+  <text x="56" y="32" fill="#94A3B8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">MALCAP / OPEN ENDPOINT SECURITY</text>
+  <text x="1224" y="32" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">MALCAP</text>
+  <g transform="translate(56,86) scale(1.625)"><path d="M32 3 L57 11.5 V29 C57 45 46.5 55.5 32 61 C17.5 55.5 7 45 7 29 V11.5 Z" fill="#133150" stroke="#2DD4BF" stroke-width="1.5" stroke-linejoin="round"/><rect x="17" y="17" width="30" height="6" rx="3" fill="#2DD4BF"/><path d="M21 27.5 V36 A11 11 0 0 0 43 36 V27.5" fill="none" stroke="#2DD4BF" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="36" r="4.5" fill="#F59E0B"/></g>
+  <line x1="192" y1="88" x2="192" y2="232" stroke="#133150"/>
+  <text x="224" y="148" font-family="'Noto Sans', Inter, Arial, sans-serif" font-size="58" font-weight="700"><tspan fill="#F8FAFC">Mal</tspan><tspan fill="#2DD4BF">Cap</tspan></text><text x="226" y="188" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="9">ENDPOINT SECURITY</text>
+  <text x="226" y="228" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="20">Community-driven endpoint security. Open by design.</text>
+  <text x="56" y="292" fill="#94A3B8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">FOUNDED AND MAINTAINED BY PHROURIOS SECURITY</text>
+  <text x="1224" y="292" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">MALCAP.ORG</text>
+</svg>
